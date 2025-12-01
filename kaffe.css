@@ -1,0 +1,157 @@
+/* CSS-variabler för färger – enklare att ändra tema på ett ställe */
+:root {
+    --ljusgron: #b7eacb;
+    --ljusrod: #fbb5b5;
+    --morkgron: #31796b;
+    --text: #3a3a3a;
+    --vit: #fff;
+}
+
+/* Grundstil för hela sidan */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif; /* Typsnitt */
+    margin: 0;                                  /* Tar bort standardmarginaler */
+    background: var(--vit);                     /* Vit bakgrund */
+    color: var(--text);                         /* Standard textfärg */
+}
+
+/* HEADER & NAVIGATION */
+
+/* Övre delen med titel och meny */
+header {
+    background: linear-gradient(90deg, var(--ljusgron), var(--ljusrod)); /* Färggradient */
+    text-align: center;    /* Centrera text */
+    padding: 1em 0;        /* Luft runt innehållet */
+}
+
+/* Titel i headern */
+header h1 {
+    margin: 0.2em 0;
+}
+
+/* Navigation (menyraden) */
+nav {
+    margin-top: 0.5em;
+}
+
+/* Länkarna i menyn */
+nav a {
+    color: var(--morkgron);      /* Textfärg på länkar */
+    margin: 0 1em;               /* Avstånd mellan länkar */
+    text-decoration: none;       /* Tar bort understrykning */
+    font-weight: bold;           /* Gör texten fet */
+}
+
+/* HUVUDLAYOUT */
+
+/* Main-behållare som centrerar innehållet */
+main {
+    max-width: 900px;    /* Maxbredd så text inte blir för bred */
+    margin: 2em auto;    /* Centrerar blocket horisontellt */
+    padding: 1em;        /* Lite luft inuti */
+}
+
+/* Varje sektion (Om oss, Meny, Kontakt) */
+section {
+    background: var(--ljusgron);     /* Ljusgrön bakgrund */
+    margin-bottom: 2em;              /* Avstånd nedåt till nästa sektion */
+    border-radius: 10px;             /* Rundade hörn */
+    padding: 1em;                    /* Luft inuti sektionen */
+    box-shadow: 0 2px 8px #eee;      /* Liten skugga för djupkänsla */
+}
+
+/* H2-rubriker i sektioner */
+h2 {
+    margin-top: 0;
+}
+
+/* Bilder i sektionerna */
+img {
+    max-width: 100%;     /* Gör bilden responsiv (skalar ner på små skärmar) */
+    border-radius: 8px;  /* Rundade hörn på bilder */
+    margin-top: 1em;     /* Avstånd uppåt från texten */
+}
+
+/* FORMULÄR */
+
+/* Formuläret staplar fält i kolumn */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Textfält och textarea i formuläret */
+form input,
+form textarea {
+    margin-bottom: 1em;              /* Avstånd mellan fält */
+    padding: 0.8em;                  /* Inre marginal för bättre läsbarhet */
+    border: 2px solid var(--morkgron); /* Kantlinje med mörkgrön färg */
+    border-radius: 5px;              /* Rundade hörn */
+    font-size: 1em;                  /* Lagom textstorlek */
+}
+
+/* Skicka-knappen */
+form button {
+    background: var(--ljusrod);      /* Bakgrundsfärg */
+    color: var(--morkgron);          /* Textfärg */
+    border: none;                    /* Ingen standardkant */
+    padding: 1em;                    /* Storlek på knappen */
+    border-radius: 5px;              /* Rundade hörn */
+    font-size: 1em;                  /* Textstorlek */
+    cursor: pointer;                 /* Visar handpekare vid hover */
+    transition: background 0.2s;     /* Mjuk övergång vid hover */
+}
+
+/* Hovereffekt på knappen */
+form button:hover {
+    background: var(--morkgron);
+    color: var(--vit);
+}
+
+/* Texten där statusmeddelandet (felmeddelande/tack) visas */
+#formStatus {
+    color: var(--morkgron);
+    font-weight: bold;
+}
+
+/* FOOTER (sidfot längst ner) */
+footer {
+    background: var(--ljusrod);
+    text-align: center;
+    padding: 1em 0;
+    color: var(--text);
+    margin-top: 2em;
+}
+
+/* RESPONSIV DESIGN – justeringar för skärmar upp till 700px breda */
+@media (max-width: 700px) {
+    /* Mindre horisontell padding på små skärmar */
+    main {
+        padding: 0.3em;
+    }
+
+    /* Lite mindre padding i sektionerna på mobil */
+    section {
+        padding: 0.8em;
+    }
+
+    /* Gör navigationslänkarna staplade istället för i rad */
+    nav a {
+        display: block;
+        margin: 0.5em 0;
+    }
+
+    /* Minska rubrikstorlek så allt får plats på små skärmar */
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    h3 {
+        font-size: 1.1rem;
+    }
+
+    /* Justerar indrag i listor på mobil */
+    ul {
+        padding-left: 1.2em;
+    }
+}

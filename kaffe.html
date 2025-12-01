@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kafe Grön & Röd</title>
+  <meta name="description" content="Välkommen till Kafe Grön & Röd – ditt lokala kaffe med fokus på miljö och gemenskap.">
+  <link rel="stylesheet" href="kaffe.css">
+</head>
+<body>
+  <header>
+    <h1>Kafe Grön & Röd</h1>
+    <nav>
+      <a href="#om">Om oss</a>
+      <a href="#meny">Meny</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+  <main>
+    <section id="om">
+      <h2>Om oss</h2>
+      <p>Välkommen till ett kaffe i hjärtat av staden, där vi brygger med hjärta och hållbarhet!</p>
+      <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80" alt="Kaffekopp med latte art">
+    </section>
+
+    <section id="meny">
+      <h2>Dagens Meny</h2>
+      <ul>
+        <li>Latte – 39 kr</li>
+        <li>Espresso – 29 kr</li>
+        <li>Kanelbulle – 25 kr</li>
+      </ul>
+    </section>
+
+    <section id="kontakt">
+      <h2>Kontaktformulär</h2>
+      <form id="contactForm">
+        <label for="name">Namn:</label>
+        <input type="text" id="name" name="name" required minlength="2">
+        <label for="email">E‑post:</label>
+        <input type="email" id="email" name="email" required>
+        <label for="message">Meddelande:</label>
+        <textarea id="message" name="message" required minlength="5"></textarea>
+        <button type="submit">Skicka</button>
+        <p id="formStatus"></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>© 2025 Kafe Grön & Röd | Följ oss på <a href="#">Instagram</a></p>
+  </footer>
+  <script src="kaffe.js"></script>
+</body>
+</html>
